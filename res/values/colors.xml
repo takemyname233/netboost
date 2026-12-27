@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F4F7F8</color>
+    <color name="card">#FFFFFF</color>
+    <color name="teal">#0F766E</color>
+    <color name="teal_dark">#0B5E58</color>
+    <color name="teal_soft">#D9F2EE</color>
+    <color name="text">#12252A</color>
+    <color name="muted">#5B6D70</color>
+    <color name="stroke">#E1E8EA</color>
+    <color name="warn">#B45309</color>
+    <color name="warn_soft">#FEF3C7</color>
+    <color name="bad">#B42318</color>
+    <color name="bad_soft">#FDE8E6</color>
+    <color name="good">#0F766E</color>
+    <color name="good_soft">#D9F2EE</color>
+</resources>
