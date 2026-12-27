@@ -1,0 +1,11 @@
+/build/
+/gen/
+/obj/
+/build-test*/
+/keystore/
+*.jks
+*.keystore
+*.iml
+.idea/
+.DS_Store
+local.properties
