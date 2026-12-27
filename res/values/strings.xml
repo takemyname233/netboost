@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">网络加速器</string>
+    <string name="service_label">Net Boost DNS</string>
+    <string name="vpn_service_description">仅接管系统 DNS 解析的本地加速服务</string>
+    <string name="notification_channel_name">DNS 加速</string>
+    <string name="notification_channel_description">本地 DNS 加速运行状态</string>
+</resources>
