@@ -1,0 +1,8 @@
+gen/io/github/ccch1mneyyy/netboost/R.java
+src/io/github/ccch1mneyyy/netboost/DnsWire.java
+src/io/github/ccch1mneyyy/netboost/NetPackets.java
+src/io/github/ccch1mneyyy/netboost/DohClient.java
+src/io/github/ccch1mneyyy/netboost/SmartResolver.java
+src/io/github/ccch1mneyyy/netboost/NetDiagnostics.java
+src/io/github/ccch1mneyyy/netboost/DnsVpnService.java
+src/io/github/ccch1mneyyy/netboost/MainActivity.java
